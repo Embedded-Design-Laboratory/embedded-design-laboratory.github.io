@@ -1,0 +1,20 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+
+node_modules/** linguist-vendored
+build/** linguist-generated
+package-lock.json linguist-generated
+
+*.js text
+*.ts text
+*.tsx text
+*.md text
+*.mdx text
+*.css text
+*.json text
