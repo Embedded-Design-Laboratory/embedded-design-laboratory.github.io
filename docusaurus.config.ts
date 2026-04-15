@@ -10,7 +10,7 @@ const config: Config = {
   baseUrl: '/',
   organizationName: 'Embedded-Design-Laboratory',
   projectName: 'embedded-design-laboratory.github.io',
-  // deploymentBranch: 'gh-pages',
+  deploymentBranch: 'gh-pages',
   trailingSlash: false,
 
   future: {
